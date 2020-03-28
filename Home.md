@@ -2,8 +2,8 @@
 
 ## ViewTube Design Documents
 * Home
-* Schema
-* Sample State
-* Frontend Routes
 * Backend Routes
+* Frontend Routes
 * MVP List
+* Sample State
+* Schema
