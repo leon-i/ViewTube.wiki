@@ -44,7 +44,7 @@
                 authorId: 2,  
                 commentableId: 18,  
                 commentableType: 'Comment',  
-                body: 'I am glad you found my cat funny!'  
+                body: 'I am glad you found my cat video funny!'  
             }  
         },  
         likes: {  
