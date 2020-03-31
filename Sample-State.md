@@ -44,7 +44,7 @@
                 authorId: 2,  
                 commentableId: 18,  
                 commentableType: 'Comment',  
-                body: 'I am glad you found my cat funny, but your video on how to eat rice did not teach me how to eat rice'  
+                body: 'I am glad you found my cat funny!'  
             }  
         },  
         likes: {  
