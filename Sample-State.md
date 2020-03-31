@@ -64,6 +64,13 @@
             }  
         }  
     },  
+    ui: {
+        loading: true/false
+    },
+    errors: {
+        login: ['Incorrect username/password combination'],
+        videoForm: ['Video title cannot be blank']
+    },
     session: {  
         currentUserId: 1  
     }  
