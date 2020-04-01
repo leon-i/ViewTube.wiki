@@ -6,12 +6,12 @@
 * **`GET /api/users`**
   * Returns user information and uploaded videos
 * **`POST /api/users`**
-  * New user creation (sign-up)
+  * New user creation (sign up)
 
 ### `session`
 * **`POST /api/session`**
   * User login
-* **`DELETE /api/users`**
+* **`DELETE /api/session`**
   * User logout
 
 ### `videos`
