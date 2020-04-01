@@ -18,7 +18,7 @@
 * **`GET /api/videos`**
   * Returns relevant videos, filtered by `data` and `params`
 * **`GET /api/videos/:videoId`**
-  * Returns single video corresponding to `videoId`
+  * Returns single video
 * **`POST /api/videos`**
   * Creates a new video
 * **`PATCH /api/videos/:videoId`**
@@ -28,9 +28,9 @@
   
 ### `comments`
 * **`GET /api/videos/:videoID/comments`**
-  * Returns comments posted on the video identified by `videoId`
+  * Returns comments posted on a video  
 * **`GET/api/videos/:videoId/comments/:commentId/comments`**
-  * Returns replies made to comment identified by `commentId`
+  * Returns replies made to comment  
 * **`POST /api/videos/:videoID/comments`**
   * Creates new comment on a video
 * **`POST /api/videos/:videoId/comments/:commentId/comments`**
