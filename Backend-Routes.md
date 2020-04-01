@@ -45,7 +45,7 @@
   * Like/dislike a video
 * **`DELETE /api/videos/:videoId/likes`**
   * Remove a like/dislike you made on a video
-* **`POST /api/videos/:videoId/comments/:commentID/likes`**
+* **`POST /api/videos/:videoId/comments/:commentId/likes`**
   * Like/dislike a comment
 * **`DELETE /api/videos/:videoId/comments/:commentId/likes`**
   * Remove a like/dislike you made on a comment
