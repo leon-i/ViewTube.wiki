@@ -27,11 +27,11 @@
   * Deletes an existing video  
   
 ### `comments`
-* **`GET /api/videos/:videoID/comments`**
+* **`GET /api/videos/:videoId/comments`**
   * Returns comments posted on a video  
 * **`GET/api/videos/:videoId/comments/:commentId/comments`**
   * Returns replies made to comment  
-* **`POST /api/videos/:videoID/comments`**
+* **`POST /api/videos/:videoId/comments`**
   * Creates new comment on a video
 * **`POST /api/videos/:videoId/comments/:commentId/comments`**
   * Creates reply to comment
@@ -41,11 +41,11 @@
   * Deletes an existing comment
 
 ### `likes`
-* **`POST /api/videos/:videoID/likes`**
+* **`POST /api/videos/:videoId/likes`**
   * Like/dislike a video
 * **`DELETE /api/videos/:videoId/likes`**
   * Remove a like/dislike you made on a video
-* **`POST /api/videos/:videoID/comments/:commentID/likes`**
+* **`POST /api/videos/:videoId/comments/:commentID/likes`**
   * Like/dislike a comment
 * **`DELETE /api/videos/:videoId/comments/:commentId/likes`**
   * Remove a like/dislike you made on a comment
