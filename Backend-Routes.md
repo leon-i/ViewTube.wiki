@@ -11,7 +11,7 @@
 ### `session`
 * **`POST /api/session`**
   * User login
-* **`DELETE/api/users`**
+* **`DELETE /api/users`**
   * User logout
 
 ### `videos`
@@ -29,7 +29,7 @@
 ### `comments`
 * **`GET /api/videos/:videoId/comments`**
   * Returns comments posted on a video  
-* **`GET/api/videos/:videoId/comments/:commentId/comments`**
+* **`GET /api/videos/:videoId/comments/:commentId/comments`**
   * Returns replies made to comment  
 * **`POST /api/videos/:videoId/comments`**
   * Creates new comment on a video
@@ -37,7 +37,7 @@
   * Creates reply to comment
 * **`PATCH /api/videos/:videoId/comments/:commentId`**
   * Edits an existing comment 
-* **`DELETE/api/videos/:videoId/comments/:commentId`**
+* **`DELETE /api/videos/:videoId/comments/:commentId`**
   * Deletes an existing comment
 
 ### `likes`
