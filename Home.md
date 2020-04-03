@@ -1,4 +1,5 @@
 # Welcome to the ViewTube wiki!
+_ViewTube is a YouTube Clone using Ruby on Rails for the Backend and React-Redux for the frontend_
 Viewtube Live Demo
 
 ## ViewTube Design Documents
