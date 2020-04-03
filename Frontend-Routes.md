@@ -27,3 +27,6 @@ The following routes will render components as the **Main Content**
   * `VideoForm`  
 * `/comments/new`  
   * `CommentForm`
+* `/results`
+  * `SearchIndex`
+    * `SearchIndexItem`
