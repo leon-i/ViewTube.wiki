@@ -29,12 +29,8 @@
 ### `comments`
 * **`GET /api/videos/:videoId/comments`**
   * Returns comments posted on a video  
-* **`GET /api/videos/:videoId/comments/:commentId/comments`**
-  * Returns replies made to comment  
 * **`POST /api/videos/:videoId/comments`**
   * Creates new comment on a video
-* **`POST /api/videos/:videoId/comments/:commentId/comments`**
-  * Creates reply to comment
 * **`PATCH /api/videos/:videoId/comments/:commentId`**
   * Edits an existing comment 
 * **`DELETE /api/videos/:videoId/comments/:commentId`**
