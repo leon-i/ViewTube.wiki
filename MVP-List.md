@@ -16,10 +16,11 @@ _ViewTube aims to serve as a clone of YouTube, a social media application in whi
 * Logged in users are able to make comments
 * Comments are listed on the page of a video
 
-## 5. Likes/Search Bar Functionality
+## 5. Likes
 * Logged in users are able to like or dislike comments/videos
 * Likes are displayed below videos and individual comments
-* Users are able to search for specific videos/users
+
+## 6. Search Bar Functionality
 
 ## 6. User Dashboard and Channels
 * Logged in users are able to see their dashboard
