@@ -21,9 +21,17 @@ _ViewTube aims to serve as a clone of YouTube, a social media application in whi
 * Likes are displayed below videos and individual comments
 
 ## 6. Search Bar Functionality
+* Users are able to search for specific videos
 
-## 6. User Dashboard and Channels
-* Logged in users are able to see their dashboard
-* User's uploaded videos are displayed on their channel
+## 6. User Profile
+* Users have a profile page where their uploaded videos are listed
 
 ## 7. Production README
+
+## BONUS User Channel
+* User profiles converted to 'channels'
+* Channels are now searchable
+* Users are able to create playlists of videos and list them on their channels  
+  
+## BONUS User Dashboard
+* Logged in users now have access to a 'dashboard' where they are able to see their video metrics
