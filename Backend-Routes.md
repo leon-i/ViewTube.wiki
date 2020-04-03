@@ -19,6 +19,8 @@
   * Returns relevant videos, filtered by `data` and `params`
 * **`GET /api/videos/:videoId`**
   * Returns single video
+* **`GET /api/videos/search`**
+  * Returns videos that result from search query
 * **`POST /api/videos`**
   * Creates a new video
 * **`PATCH /api/videos/:videoId`**
